@@ -59,3 +59,60 @@
     window.addEventListener("hashchange", openTarget);
     openTarget();
 })();
+
+// Client engagements: "show more" label, and filtering by area. Without JavaScript every card
+// stays visible and the filter buttons stay hidden.
+(function () {
+    document.querySelectorAll("details[data-more]").forEach(function (details) {
+        var summary = details.querySelector("summary");
+        details.addEventListener("toggle", function () {
+            summary.textContent = details.open ? summary.getAttribute("data-open") : summary.getAttribute("data-closed");
+        });
+    });
+
+    var root = document.querySelector("[data-filters]");
+    if (!root) return;
+    var cards = Array.prototype.slice.call(document.querySelectorAll(".engagement"));
+    var status = root.querySelector(".filter-status");
+    root.hidden = false;
+
+    function apply(filter) {
+        var shown = 0;
+        root.querySelectorAll(".filter-btn").forEach(function (button) {
+            button.setAttribute("aria-pressed", String(button.getAttribute("data-filter") === filter));
+        });
+        cards.forEach(function (card) {
+            var match = filter === "all" || card.getAttribute("data-categories").split(" ").indexOf(filter) !== -1;
+            card.hidden = !match;
+            if (match) shown += 1;
+        });
+        // A filter reveals matching cards inside "show more"; "All" restores the reader's choice.
+        document.querySelectorAll("details[data-more]").forEach(function (details) {
+            var summary = details.querySelector("summary");
+            if (filter === "all") {
+                summary.hidden = false;
+                details.hidden = false;
+                if (details.hasAttribute("data-was-open")) {
+                    details.open = details.getAttribute("data-was-open") === "true";
+                    details.removeAttribute("data-was-open");
+                }
+            } else {
+                if (!details.hasAttribute("data-was-open")) details.setAttribute("data-was-open", String(details.open));
+                details.open = true;
+                summary.hidden = true;
+                details.hidden = details.querySelectorAll(".engagement:not([hidden])").length === 0;
+            }
+        });
+        document.querySelectorAll(".engagement-group").forEach(function (group) {
+            group.querySelector(".filter-empty").hidden = group.querySelectorAll(".engagement:not([hidden])").length > 0;
+        });
+        status.textContent = filter === "all"
+            ? "Showing all " + cards.length + " engagements"
+            : "Showing " + shown + " of " + cards.length + " engagements";
+    }
+
+    root.addEventListener("click", function (event) {
+        var button = event.target.closest(".filter-btn");
+        if (button) apply(button.getAttribute("data-filter"));
+    });
+})();

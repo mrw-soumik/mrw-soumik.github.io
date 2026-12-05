@@ -321,79 +321,406 @@
                 <div class="section-header">
                     <p class="eyebrow">Client work</p>
                     <h2 id="client-title">Selected professional client engagements</h2>
-                    <p>My client work is under NDA, so these are brief, approved summaries of selected projects: the domain and my role, without client data, results or code. Each card shows the engagement's stage. I'm glad to talk through my approach in interviews, within those limits.</p>
-                    <p>Across these engagements I've built with Google's Agent Development Kit (ADK), Vertex AI Agent Engine and Gemini Enterprise, LangGraph and the Model Context Protocol (MCP), and DeepEval regression testing, on AWS, Azure and Google Cloud.</p>
+                    <p>A selection of professional engagements spanning artificial intelligence, enterprise software engineering, data analytics, cloud architecture, technical consulting and web development.</p>
+                    <p>My contributions cover the solution lifecycle, including business discovery, requirements analysis, feasibility assessment, architecture, implementation, evaluation, deployment and technical handover, as applicable to each engagement.</p>
+                    <p>Across my AI engagements, I have worked with Google's Agent Development Kit (ADK), Vertex AI Agent Engine, Gemini Enterprise, LangGraph, Model Context Protocol (MCP) and DeepEval, alongside AWS, Microsoft Azure and Google Cloud.</p>
+                    <p>To respect client confidentiality and non-disclosure agreements, these summaries are limited to authorized descriptions of project scope, technical contributions and engagement stages. Confidential data, proprietary code and internal results are excluded. "Delivered" means the agreed scope was completed and handed over, which is not always a production deployment.</p>
                 </div>
-                <div class="grid grid-3">
-                    <article class="card case-compact">
-                        <p class="case-meta">StarLuv · Retail product discovery</p>
-                        <p class="case-stage">In delivery</p>
-                        <h3>Personalized product recommendations</h3>
-                        <p>Built the personalization and ranking of a retrieve, rank and explain recommendation workflow, with evaluation checks and automated tests.</p>
-                        <ul class="tags"><li>Python</li><li>Vector search</li><li>LLM APIs</li><li>Evaluation</li></ul>
-                    </article>
-                    <article class="card case-compact">
-                        <p class="case-meta">Artinus · B2B AI and data analytics</p>
-                        <p class="case-stage">Delivered</p>
-                        <h3>Document intelligence and RAG platform</h3>
-                        <p>Built and owned a cloud platform that extracts structured data from business documents, validates it and answers questions with citations, with CI quality and security checks.</p>
-                        <ul class="tags"><li>Python</li><li>Azure</li><li>OCR</li><li>pgvector</li><li>CI/CD</li></ul>
-                    </article>
-                    <article class="card case-compact">
-                        <p class="case-meta">OmaScan · Accessibility and 3D home assessment</p>
-                        <p class="case-stage">MVP</p>
-                        <h3>3D scan intelligence</h3>
-                        <p>Built an engine that turns 3D home scans into structured fixture data for accessibility assessments, designed to flag uncertain results instead of guessing.</p>
-                        <ul class="tags"><li>Python</li><li>3D and vision</li><li>Structured outputs</li></ul>
-                    </article>
-                    <article class="card case-compact">
-                        <p class="case-meta">DuaTask · Business operations</p>
-                        <p class="case-stage">Delivered</p>
-                        <h3>Cloud deployment and production readiness</h3>
-                        <p>Primary contributor on a document-processing platform: private cloud deployment on Azure, infrastructure as code, automated tests and handover documentation.</p>
-                        <ul class="tags"><li>Azure</li><li>Python</li><li>Infrastructure as code</li><li>Documentation</li></ul>
-                    </article>
-                    <article class="card case-compact">
-                        <p class="case-meta">Weeva · Business decision support</p>
-                        <p class="case-stage">MVP in progress</p>
-                        <h3>Evidence-verification pipeline</h3>
-                        <p>Building an MVP that gathers public evidence for a business question, checks every quote against its source and summarizes the findings into a recommendation.</p>
-                        <ul class="tags"><li>Python</li><li>LLM verification</li><li>Web search</li><li>Evaluation</li></ul>
-                    </article>
-                    <article class="card case-compact">
-                        <p class="case-meta">Nucliq · Healthcare and biotech</p>
-                        <p class="case-stage">Prototype and production support</p>
-                        <h3>Knowledge assistant (RAG)</h3>
-                        <p>Built the first serverless RAG prototype on AWS and supported the production build: document ingestion, vector retrieval and guardrails for health-related answers.</p>
-                        <ul class="tags"><li>AWS</li><li>RAG</li><li>pgvector</li><li>Terraform</li></ul>
-                    </article>
+                <!-- engagements:start (generated by scripts/build-engagements.py from scripts/engagements.json) -->
+                <div class="engagement-filters" data-filters hidden>
+                    <p class="list-heading" id="engagement-filter-label">Filter by area</p>
+                    <div class="filter-buttons" role="group" aria-labelledby="engagement-filter-label">
+                        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All engagements</button>
+                        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI &amp; Machine Learning</button>
+                        <button type="button" class="filter-btn" data-filter="genai" aria-pressed="false">Generative &amp; Agentic AI</button>
+                        <button type="button" class="filter-btn" data-filter="software" aria-pressed="false">Software Engineering</button>
+                        <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data &amp; Analytics</button>
+                        <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+                        <button type="button" class="filter-btn" data-filter="architecture" aria-pressed="false">Solution Architecture</button>
+                        <button type="button" class="filter-btn" data-filter="analysis" aria-pressed="false">Business &amp; Systems Analysis</button>
+                        <button type="button" class="filter-btn" data-filter="leadership" aria-pressed="false">Technical Leadership</button>
+                        <button type="button" class="filter-btn" data-filter="health" aria-pressed="false">Healthcare &amp; Accessibility</button>
+                        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+                    </div>
+                    <p class="filter-status" role="status"></p>
                 </div>
-                <details class="more">
-                    <summary>Show 3 more client projects</summary>
-                    <div class="more-body grid grid-3">
-                        <article class="card case-compact">
-                            <p class="case-meta">Audyse · Audio AI</p>
-                            <p class="case-stage">Prototype</p>
-                            <h3>Emergency sound detection</h3>
-                            <p>Prototyped emergency-sound detection with direction estimation for noisy environments, and assessed DSP and AI trade-offs under real-time limits.</p>
-                            <ul class="tags"><li>Python</li><li>Audio ML</li><li>ONNX</li></ul>
+                <div class="engagement-group">
+                    <h3 class="group-title">Genesis AI Garage client engagements</h3>
+                    <p class="group-note">Engagements from my roles at Genesis AI Garage.</p>
+                    <div class="grid grid-3">
+                        <article class="card case-compact engagement" data-categories="software cloud health leadership analysis">
+                            <p class="case-meta">Kedge Health · Healthcare technology and clinical workflow systems</p>
+                            <p class="case-stage">In Delivery</p>
+                            <h4>Clinical workflow engineering and platform reliability</h4>
+                            <p>Contributing to the development and improvement of a healthcare software platform: clinical workflow logic, application features, database changes, automated testing, code reviews and cloud deployment planning, along with technical coordination, implementation planning and stakeholder communication.</p>
+                            <ul class="tags"><li>Software Engineering</li><li>AWS</li><li>Database Engineering</li><li>Automated Testing</li><li>CI/CD</li><li>Software Architecture</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Clinical rules and workflow implementation</li>
+                                    <li>Application and backend engineering</li>
+                                    <li>Database changes and migrations</li>
+                                    <li>Automated regression testing</li>
+                                    <li>Code and architecture reviews</li>
+                                    <li>Software reliability and quality assurance</li>
+                                    <li>Cloud infrastructure and deployment planning</li>
+                                    <li>Technical documentation</li>
+                                    <li>Implementation estimation</li>
+                                    <li>Stakeholder communication</li>
+                                </ul>
+                            </details>
                         </article>
-                        <article class="card case-compact">
-                            <p class="case-meta">Nditive · Environmental sensor analytics</p>
-                            <p class="case-stage">Prototype</p>
-                            <h3>Forecasting and anomaly detection</h3>
-                            <p>Prototyped forecasting and anomaly-detection models for environmental sensor data and reported results through dashboards.</p>
-                            <ul class="tags"><li>Python</li><li>XGBoost</li><li>Anomaly detection</li><li>Grafana</li></ul>
+                        <article class="card case-compact engagement" data-categories="ai genai data software cloud architecture">
+                            <p class="case-meta">Artinus · B2B AI and data analytics</p>
+                            <p class="case-stage">Delivered</p>
+                            <h4>Enterprise document intelligence and RAG platform</h4>
+                            <p>Built and owned the technical development of a cloud-based document intelligence platform that extracts and validates structured information from business documents and answers questions with citations. Supported end-to-end implementation, data processing, cloud integration, automated quality checks and technical delivery.</p>
+                            <ul class="tags"><li>Python</li><li>Microsoft Azure</li><li>OCR</li><li>RAG</li><li>pgvector</li><li>CI/CD</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Intelligent document processing</li>
+                                    <li>Structured data extraction</li>
+                                    <li>OCR and document understanding</li>
+                                    <li>Data validation and transformation</li>
+                                    <li>Business document ingestion pipelines</li>
+                                    <li>Retrieval-augmented generation</li>
+                                    <li>Vector database integration</li>
+                                    <li>Citation-backed question answering</li>
+                                    <li>Cloud infrastructure</li>
+                                    <li>Automated testing and security checks</li>
+                                    <li>Technical delivery and documentation</li>
+                                </ul>
+                            </details>
                         </article>
-                        <article class="card case-compact">
-                            <p class="case-meta">Soma Health · Clinical workflow support</p>
-                            <p class="case-stage">Architecture review</p>
-                            <h3>Healthcare AI architecture review</h3>
-                            <p>Reviewed and contributed to a healthcare AI platform's architecture: retrieval, logging, deployment and cost considerations for a privacy-sensitive workflow.</p>
-                            <ul class="tags"><li>AWS</li><li>RAG</li><li>Architecture review</li></ul>
+                        <article class="card case-compact engagement" data-categories="software genai health leadership analysis">
+                            <p class="case-meta">Confidential client · Accessibility and inclusive education</p>
+                            <p class="case-stage">In Delivery</p>
+                            <h4>Accessible and personalized learning application</h4>
+                            <p>Leading technical delivery of a customizable 2D learning application for inclusive, accessible learning: application architecture, personalized content workflows, accessibility features, front-end implementation, quality assurance and stakeholder coordination.</p>
+                            <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Accessibility</li><li>Generative AI</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Requirements discovery</li>
+                                    <li>Technical project leadership</li>
+                                    <li>Full-stack application development</li>
+                                    <li>Accessible user interface design</li>
+                                    <li>Personalized learning content</li>
+                                    <li>Customizable visual characters and inclusive representation</li>
+                                    <li>AI-assisted visual content workflows</li>
+                                    <li>Offline functionality and printable content</li>
+                                    <li>Software testing and quality assurance</li>
+                                    <li>Technical documentation and deployment planning</li>
+                                    <li>Client demonstrations and stakeholder feedback</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="ai genai data software">
+                            <p class="case-meta">StarLuv · Retail product discovery</p>
+                            <p class="case-stage">Delivered</p>
+                            <h4>Intelligent product discovery and personalization</h4>
+                            <p>Developed personalization and ranking components within a retrieve, rank and explain recommendation workflow, and contributed to product data onboarding, semantic retrieval, recommendation validation and automated evaluation.</p>
+                            <ul class="tags"><li>Python</li><li>Recommendation Systems</li><li>Vector Search</li><li>Semantic Search</li><li>LLM APIs</li><li>Evaluation</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Recommendation systems and user preference modelling</li>
+                                    <li>Product personalization</li>
+                                    <li>Product data processing</li>
+                                    <li>Semantic search and vector retrieval</li>
+                                    <li>Recommendation ranking</li>
+                                    <li>LLM-assisted explanations</li>
+                                    <li>Evaluation frameworks and automated regression testing</li>
+                                    <li>Recommendation quality assessment</li>
+                                    <li>Experimentation infrastructure</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="ai genai cloud health architecture">
+                            <p class="case-meta">Nucliq · Healthcare and biotechnology</p>
+                            <p class="case-stage">Prototype and Production Support</p>
+                            <h4>Biomedical knowledge assistant and RAG platform</h4>
+                            <p>Developed the initial serverless RAG prototype on AWS and supported the broader production implementation, including document ingestion, vector retrieval and guardrails for health-related answers.</p>
+                            <ul class="tags"><li>AWS</li><li>Python</li><li>RAG</li><li>pgvector</li><li>Terraform</li><li>Responsible AI</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Serverless AI prototyping</li>
+                                    <li>Document ingestion</li>
+                                    <li>Knowledge retrieval and retrieval-augmented generation</li>
+                                    <li>Vector database integration</li>
+                                    <li>Guardrails for health-related responses</li>
+                                    <li>Cloud infrastructure and infrastructure automation</li>
+                                    <li>Production implementation support</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="ai software data cloud">
+                            <p class="case-meta">DuaTask · Business operations and pharmacy-related document workflows</p>
+                            <p class="case-stage">Delivered</p>
+                            <h4>Intelligent document processing and cloud deployment</h4>
+                            <p>Contributed to an end-to-end document processing platform covering structured data extraction, validation, barcode-related processing and secure cloud deployment, and supported infrastructure automation, automated testing, production readiness and technical handover of the delivered scope.</p>
+                            <ul class="tags"><li>Python</li><li>Microsoft Azure</li><li>OCR</li><li>Document Intelligence</li><li>Infrastructure as Code</li><li>Automated Testing</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>PDF document processing and document understanding</li>
+                                    <li>Structured data extraction and JSON output</li>
+                                    <li>Data validation</li>
+                                    <li>Barcode matching and processing</li>
+                                    <li>Lot and expiry information extraction</li>
+                                    <li>Private cloud deployment</li>
+                                    <li>Infrastructure as code</li>
+                                    <li>Automated testing</li>
+                                    <li>Production readiness and handover documentation</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="cloud architecture analysis leadership">
+                            <p class="case-meta">SubC · Industrial technology and hybrid AI infrastructure</p>
+                            <p class="case-stage">Feasibility Assessment</p>
+                            <h4>Hybrid AI architecture and deployment planning</h4>
+                            <p>Evaluated hybrid local and cloud AI deployment approaches, weighing technical feasibility, infrastructure requirements, operating costs, dependencies and phased delivery, and supported architecture planning to inform implementation decisions.</p>
+                            <ul class="tags"><li>Cloud Architecture</li><li>Hybrid AI</li><li>Local AI Deployment</li><li>Cost Modelling</li><li>Solution Architecture</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Technical discovery</li>
+                                    <li>Hybrid local and cloud architecture</li>
+                                    <li>Deployment feasibility assessment</li>
+                                    <li>Infrastructure requirements analysis</li>
+                                    <li>Cloud versus local processing evaluation</li>
+                                    <li>Operating cost analysis</li>
+                                    <li>Technical risk assessment</li>
+                                    <li>Implementation, dependency and milestone planning</li>
+                                    <li>Stakeholder communication</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="ai software data analysis">
+                            <p class="case-meta">QualiTEAS · Industrial technology and interactive mapping</p>
+                            <p class="case-stage">Proof of Concept</p>
+                            <h4>Computer vision and interactive mapping</h4>
+                            <p>Contributed to a computer vision proof of concept that turns complex static maps into structured, interactive digital representations, including visual data processing and technical planning for later implementation.</p>
+                            <ul class="tags"><li>Python</li><li>Computer Vision</li><li>Image Processing</li><li>Image Segmentation</li><li>Interactive Visualization</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Image and map processing</li>
+                                    <li>Region identification and segmentation</li>
+                                    <li>Structured visual data extraction</li>
+                                    <li>Interactive map representation</li>
+                                    <li>Dataset assessment</li>
+                                    <li>Proof-of-concept development</li>
+                                    <li>Requirements analysis and technical planning</li>
+                                    <li>Client coordination</li>
+                                </ul>
+                            </details>
                         </article>
                     </div>
-                </details>
+                    <details class="more" data-more>
+                        <summary data-closed="Show 6 more client engagements" data-open="Show fewer client engagements">Show 6 more client engagements</summary>
+                        <div class="more-body grid grid-3">
+                            <article class="card case-compact engagement" data-categories="ai health data">
+                                <p class="case-meta">OmaScan · Accessibility and 3D home assessment</p>
+                                <p class="case-stage">MVP</p>
+                                <h4>3D scan intelligence and accessibility assessment</h4>
+                                <p>Built a machine learning engine that turns 3D home scans into structured fixture information for accessibility assessments, with uncertainty-aware processing that flags cases needing further review.</p>
+                                <ul class="tags"><li>Python</li><li>LiDAR</li><li>Computer Vision</li><li>3D Data Processing</li><li>Structured Outputs</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>3D scan processing</li>
+                                        <li>LiDAR and spatial data analysis</li>
+                                        <li>Fixture identification</li>
+                                        <li>Structured data generation</li>
+                                        <li>Spatial measurement assessment</li>
+                                        <li>Model evaluation</li>
+                                        <li>Uncertainty-aware processing</li>
+                                        <li>MVP development</li>
+                                    </ul>
+                                </details>
+                            </article>
+                            <article class="card case-compact engagement" data-categories="ai data software">
+                                <p class="case-meta">Scient · Scientific technology and hyperspectral analytics</p>
+                                <p class="case-stage">Development and Evaluation</p>
+                                <h4>Hyperspectral data processing and mineral identification</h4>
+                                <p>Contributed to hyperspectral data processing workflows covering signal preprocessing, noise reduction, mineral identification and visualization to support scientific data interpretation.</p>
+                                <ul class="tags"><li>Python</li><li>Hyperspectral Imaging</li><li>Signal Processing</li><li>Scientific Computing</li><li>Data Visualization</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>Hyperspectral data processing</li>
+                                        <li>Spectral signal analysis</li>
+                                        <li>Despiking and noise reduction</li>
+                                        <li>Data preprocessing</li>
+                                        <li>Mineral identification</li>
+                                        <li>Scientific data visualization</li>
+                                        <li>User interface development</li>
+                                        <li>Technical evaluation</li>
+                                    </ul>
+                                </details>
+                            </article>
+                            <article class="card case-compact engagement" data-categories="ai">
+                                <p class="case-meta">Audyse · Audio AI and industrial sound processing</p>
+                                <p class="case-stage">Prototyping and Technical Evaluation</p>
+                                <h4>Audio intelligence and edge AI optimization</h4>
+                                <p>Contributed to emergency sound detection, direction estimation, edge model optimization and industrial noise reduction, comparing machine learning and signal processing approaches against real-time and deployment constraints. Not every approach evaluated was taken forward.</p>
+                                <ul class="tags"><li>Python</li><li>Audio ML</li><li>ONNX</li><li>Edge AI</li><li>Signal Processing</li><li>DeepFilterNet</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>Emergency sound and acoustic event detection</li>
+                                        <li>Sound direction estimation</li>
+                                        <li>Audio classification and real-time processing</li>
+                                        <li>Edge model optimization</li>
+                                        <li>Industrial noise reduction</li>
+                                        <li>Deep learning-based denoising (DeepFilterNet, DTLN)</li>
+                                        <li>Digital signal processing</li>
+                                        <li>Model benchmarking</li>
+                                        <li>Technical feasibility analysis</li>
+                                    </ul>
+                                </details>
+                            </article>
+                            <article class="card case-compact engagement" data-categories="ai data">
+                                <p class="case-meta">Nditive · Environmental sensor analytics</p>
+                                <p class="case-stage">Prototype</p>
+                                <h4>Predictive analytics and anomaly detection</h4>
+                                <p>Prototyped forecasting and anomaly-detection models for environmental sensor data to assess predictive analytics approaches, and reported findings through monitoring dashboards.</p>
+                                <ul class="tags"><li>Python</li><li>XGBoost</li><li>Time-Series Analysis</li><li>Anomaly Detection</li><li>Grafana</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>Sensor data analysis</li>
+                                        <li>Time-series preprocessing</li>
+                                        <li>Forecasting</li>
+                                        <li>Anomaly detection</li>
+                                        <li>Predictive maintenance exploration</li>
+                                        <li>Machine learning evaluation</li>
+                                        <li>Monitoring dashboards</li>
+                                        <li>Technical reporting</li>
+                                    </ul>
+                                </details>
+                            </article>
+                            <article class="card case-compact engagement" data-categories="architecture health cloud">
+                                <p class="case-meta">Soma Health · Clinical workflow support</p>
+                                <p class="case-stage">Architecture Review</p>
+                                <h4>Healthcare AI architecture and privacy-sensitive deployment</h4>
+                                <p>Reviewed and contributed to the architecture of a healthcare AI platform, assessing retrieval workflows, logging, deployment approaches, infrastructure costs and privacy considerations for a sensitive healthcare setting.</p>
+                                <ul class="tags"><li>AWS</li><li>RAG</li><li>Solution Architecture</li><li>Privacy by Design</li><li>Cloud Cost Analysis</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>AI solution architecture review</li>
+                                        <li>Retrieval architecture assessment</li>
+                                        <li>Cloud infrastructure assessment</li>
+                                        <li>Logging considerations</li>
+                                        <li>Privacy and security considerations</li>
+                                        <li>Deployment planning</li>
+                                        <li>Operating cost analysis</li>
+                                        <li>Healthcare regulatory considerations</li>
+                                        <li>Technical recommendations</li>
+                                    </ul>
+                                </details>
+                            </article>
+                            <article class="card case-compact engagement" data-categories="ai genai analysis software">
+                                <p class="case-meta">Weeva · Business decision support</p>
+                                <p class="case-stage">MVP in Progress</p>
+                                <h4>Evidence verification and AI decision support</h4>
+                                <p>Contributing to an MVP that gathers public evidence for business questions, verifies quotations against their original sources and synthesizes the findings into evidence-supported recommendations.</p>
+                                <ul class="tags"><li>Python</li><li>LLM Verification</li><li>Web Search</li><li>Information Retrieval</li><li>Evaluation</li><li>Generative AI</li></ul>
+                                <details class="scope">
+                                    <summary>Scope of contributions</summary>
+                                    <ul>
+                                        <li>Business question analysis</li>
+                                        <li>Web-based information retrieval</li>
+                                        <li>Evidence collection</li>
+                                        <li>Source verification and quotation validation</li>
+                                        <li>LLM-based information synthesis</li>
+                                        <li>Recommendation generation</li>
+                                        <li>Evaluation and reliability checks</li>
+                                    </ul>
+                                </details>
+                            </article>
+                        </div>
+                    </details>
+                    <p class="note filter-empty" hidden>No engagements in this group match this filter.</p>
+                </div>
+                <div class="engagement-group">
+                    <h3 class="group-title">Independent professional engagements</h3>
+                    <p class="group-note">Work outside Genesis AI Garage.</p>
+                    <div class="grid grid-3">
+                        <article class="card case-compact engagement" data-categories="architecture genai analysis">
+                            <p class="case-meta">NexZenCX · Customer experience and enterprise AI</p>
+                            <p class="case-stage">Architecture and Roadmap Planning</p>
+                            <h4>Enterprise AI customer experience platform</h4>
+                            <p>Contributed to the technical architecture and implementation roadmap for an AI-enabled customer experience platform, defining platform capabilities, system requirements, implementation priorities and phased delivery milestones.</p>
+                            <p class="case-attribution">Independent professional engagement</p>
+                            <ul class="tags"><li>Generative AI</li><li>Solution Architecture</li><li>Business Analysis</li><li>Product Roadmap</li><li>Enterprise AI</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Business requirements analysis</li>
+                                    <li>Enterprise AI solution planning</li>
+                                    <li>Customer experience platform architecture</li>
+                                    <li>Functional capability definition</li>
+                                    <li>AI integration planning</li>
+                                    <li>System design considerations</li>
+                                    <li>Technical feasibility assessment</li>
+                                    <li>Product roadmap and phased implementation planning</li>
+                                    <li>Technical prioritization</li>
+                                </ul>
+                            </details>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="software web analysis">
+                            <p class="case-meta">Idea Box 360 · Business consulting and venture development</p>
+                            <p class="case-stage">Delivered</p>
+                            <h4>Corporate website design and development</h4>
+                            <p>Designed, developed and delivered a corporate website aligned with the client's brand, business goals and services, managing implementation, responsive design, content presentation and refinements based on client feedback.</p>
+                            <p class="case-attribution">Independent contracted engagement</p>
+                            <ul class="tags"><li>Web Development</li><li>Frontend Development</li><li>Responsive Design</li><li>UI/UX</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Client requirements gathering</li>
+                                    <li>Website architecture</li>
+                                    <li>Website design and development</li>
+                                    <li>Responsive user interface development</li>
+                                    <li>Brand alignment</li>
+                                    <li>Content presentation and service information organization</li>
+                                    <li>Client feedback and refinement</li>
+                                    <li>Final delivery and client acceptance</li>
+                                </ul>
+                            </details>
+                            <div class="link-row"><a href="https://ideabox360.com/"><svg aria-hidden="true"><use href="#i-external"/></svg>ideabox360.com</a></div>
+                        </article>
+                        <article class="card case-compact engagement" data-categories="software web analysis">
+                            <p class="case-meta">Yetman Marine · Marine industry</p>
+                            <p class="case-stage">Delivered</p>
+                            <h4>Marine industry business website</h4>
+                            <p>Developed and delivered a responsive business website tailored to the client's industry, services and online presence, incorporating client feedback throughout implementation.</p>
+                            <p class="case-attribution">Independent contracted engagement</p>
+                            <ul class="tags"><li>Web Development</li><li>Frontend Development</li><li>Responsive Design</li><li>UI/UX</li></ul>
+                            <details class="scope">
+                                <summary>Scope of contributions</summary>
+                                <ul>
+                                    <li>Business requirements analysis</li>
+                                    <li>Website design and development</li>
+                                    <li>Responsive front-end implementation</li>
+                                    <li>Industry-specific content presentation</li>
+                                    <li>Service information architecture</li>
+                                    <li>User experience improvements</li>
+                                    <li>Client feedback incorporation</li>
+                                    <li>Final delivery and client acceptance</li>
+                                </ul>
+                            </details>
+                            <div class="link-row"><a href="https://yetmanmarine.ca/"><svg aria-hidden="true"><use href="#i-external"/></svg>yetmanmarine.ca</a></div>
+                        </article>
+                    </div>
+                    <p class="note filter-empty" hidden>No engagements in this group match this filter.</p>
+                </div>
+                <!-- engagements:end -->
             </div>
         </section>
 
@@ -402,7 +729,7 @@
                 <div class="section-header">
                     <p class="eyebrow">Leadership</p>
                     <h2 id="leadership-title">Leadership and technical delivery</h2>
-                    <p>How I lead client AI engagements at Genesis AI Garage, from the first scoping conversation to handover.</p>
+                    <p>How I lead and deliver at Genesis AI Garage: client engagements, startup advisory, internal tools and technical training.</p>
                 </div>
                 <div class="grid grid-3">
                     <article class="card case-compact">
@@ -411,11 +738,11 @@
                     </article>
                     <article class="card case-compact">
                         <h3>Scoping, estimates and architecture</h3>
-                        <p>Turn requirements sessions into prioritized backlogs, estimates, milestones and acceptance criteria, and weigh options such as hybrid cloud and local deployment against operating costs.</p>
+                        <p>Turn requirements sessions into prioritized backlogs, estimates, milestones and acceptance criteria, manage technical risks and dependencies, and weigh options such as hybrid cloud and local deployment against operating costs.</p>
                     </article>
                     <article class="card case-compact">
-                        <h3>AI adoption roadmaps</h3>
-                        <p>Advise founders on feasibility, operating costs and delivery risks, and turn the findings into technical scope and business recommendations.</p>
+                        <h3>Startup advisory and AI adoption</h3>
+                        <p>Advise founders, including through Evolve program engagements, on AI opportunities, product feasibility, technology selection, operating costs and delivery risks, and turn the findings into solution recommendations and implementation roadmaps.</p>
                     </article>
                     <article class="card case-compact">
                         <h3>Engineering quality and release readiness</h3>
@@ -427,7 +754,11 @@
                     </article>
                     <article class="card case-compact">
                         <h3>Workshops and training</h3>
-                        <p>Recurring workshops for 30+ Genesis founders and co-founders, 30+ ExpertiseHub participants and 38 techNL attendees, plus a public two-hour workshop on spec-driven, AI-assisted development.</p>
+                        <p>Recurring workshops for 30+ Genesis founders and co-founders, 30+ ExpertiseHub participants and 38 techNL attendees. Sessions I have led or contributed to include GDG Build with AI, a techNL vibe coding workshop, Evolve advanced technical sessions and a public two-hour workshop on spec-driven, AI-assisted development.</p>
+                    </article>
+                    <article class="card case-compact">
+                        <h3>Internal engineering initiative</h3>
+                        <p>Contributed to the design and development of an internal platform for AI project discovery, delivery workflows and operational management, using AI-assisted workflows (LangGraph) and infrastructure as code (Terraform) on Azure.</p>
                     </article>
                 </div>
                 <p class="note">Public examples of this work: the <a href="https://github.com/mrw-soumik/business-analysis-council-minutes-search">business analysis case study</a> (requirements, UAT and traceability) and the <a href="https://github.com/mrw-soumik/vibe-coding-engineered">MVPFlow workshop</a>.</p>

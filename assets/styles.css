@@ -733,11 +733,39 @@ a:hover { color: var(--accent-hover); }
     width: fit-content;
     margin: 0 0 8px;
     padding: 2px 9px;
+    border: 1px solid var(--border-strong);
     border-radius: 999px;
-    background: var(--accent-soft);
-    color: var(--accent);
+    color: var(--text-muted);
     font-size: 0.76rem;
     font-weight: 600;
 }
 .hero-status { margin: 12px 0 0; color: var(--text-faint); font-size: 0.92rem; font-weight: 500; }
 .grid + .note { margin-top: 18px; }
+
+/* Client engagements: groups, cards, contribution details and area filters. */
+.engagement[hidden], .more[hidden], .filter-empty[hidden], [data-filters][hidden] { display: none; }
+.card h4 { margin: 0 0 8px; }
+.case-compact h4 { font-size: 1.05rem; }
+.group-title { margin: 40px 0 4px; font-size: 1.2rem; }
+.group-note { margin: 0 0 18px; color: var(--text-muted); }
+.case-attribution { margin: 0 0 12px; color: var(--text-faint); font-size: 0.86rem; font-weight: 500; }
+.scope { margin-top: auto; padding-top: 4px; }
+.scope > summary { cursor: pointer; color: var(--accent); font-size: 0.9rem; font-weight: 600; }
+.scope > ul { margin: 8px 0 0; padding-left: 18px; color: var(--text-muted); font-size: 0.9rem; }
+.scope + .link-row { margin-top: 12px; }
+.engagement-filters { margin: 8px 0 0; }
+.filter-buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.filter-btn {
+    padding: 5px 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.86rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+.filter-btn:hover { border-color: var(--accent); }
+.filter-btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-contrast); }
+.filter-status { min-height: 1.4em; margin: 10px 0 0; color: var(--text-faint); font-size: 0.88rem; }
