@@ -769,3 +769,4 @@ a:hover { color: var(--accent-hover); }
 .filter-btn:hover { border-color: var(--accent); }
 .filter-btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-contrast); }
 .filter-status { min-height: 1.4em; margin: 10px 0 0; color: var(--text-faint); font-size: 0.88rem; }
+.stat { margin: 0 0 4px; color: var(--text); font-size: 1.8rem; font-weight: 700; line-height: 1.1; }

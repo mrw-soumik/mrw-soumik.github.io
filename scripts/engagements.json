@@ -34,7 +34,7 @@
       "domain": "Healthcare technology and clinical workflow systems",
       "stage": "In Delivery",
       "title": "Clinical workflow engineering and platform reliability",
-      "description": "Contributing to the development and improvement of a healthcare software platform: clinical workflow logic, application features, database changes, automated testing, code reviews and cloud deployment planning, along with technical coordination, implementation planning and stakeholder communication.",
+      "description": "Contributing to the development and improvement of a healthcare software platform: workflow features, application functionality, database changes, automated testing, code reviews and cloud deployment planning, along with technical coordination, implementation planning and stakeholder communication.",
       "tags": [
         "Software Engineering",
         "AWS",
@@ -44,7 +44,7 @@
         "Software Architecture"
       ],
       "scope": [
-        "Clinical rules and workflow implementation",
+        "Healthcare workflow implementation",
         "Application and backend engineering",
         "Database changes and migrations",
         "Automated regression testing",
@@ -66,7 +66,7 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Artinus",
+      "client": "Artinus Consulting",
       "domain": "B2B AI and data analytics",
       "stage": "Delivered",
       "title": "Enterprise document intelligence and RAG platform",
@@ -104,11 +104,11 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Confidential client",
+      "client": "My Speech Balloon",
       "domain": "Accessibility and inclusive education",
       "stage": "In Delivery",
       "title": "Accessible and personalized learning application",
-      "description": "Leading technical delivery of a customizable 2D learning application for inclusive, accessible learning: application architecture, personalized content workflows, accessibility features, front-end implementation, quality assurance and stakeholder coordination.",
+      "description": "Leading technical delivery of an accessible, personalized learning application: application architecture, full-stack implementation, accessibility, quality assurance and stakeholder coordination.",
       "tags": [
         "Next.js",
         "React",
@@ -122,10 +122,8 @@
         "Technical project leadership",
         "Full-stack application development",
         "Accessible user interface design",
-        "Personalized learning content",
-        "Customizable visual characters and inclusive representation",
-        "AI-assisted visual content workflows",
-        "Offline functionality and printable content",
+        "Personalized learning features",
+        "AI-assisted content workflows",
         "Software testing and quality assurance",
         "Technical documentation and deployment planning",
         "Client demonstrations and stakeholder feedback"
@@ -141,7 +139,7 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "StarLuv",
+      "client": "Starluv",
       "domain": "Retail product discovery",
       "stage": "Delivered",
       "title": "Intelligent product discovery and personalization",
@@ -175,7 +173,7 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Nucliq",
+      "client": "Nucliq Biologics",
       "domain": "Healthcare and biotechnology",
       "stage": "Prototype and Production Support",
       "title": "Biomedical knowledge assistant and RAG platform",
@@ -209,10 +207,10 @@
       "group": "genesis",
       "featured": true,
       "client": "DuaTask",
-      "domain": "Business operations and pharmacy-related document workflows",
+      "domain": "Healthcare operations and document workflows",
       "stage": "Delivered",
       "title": "Intelligent document processing and cloud deployment",
-      "description": "Contributed to an end-to-end document processing platform covering structured data extraction, validation, barcode-related processing and secure cloud deployment, and supported infrastructure automation, automated testing, production readiness and technical handover of the delivered scope.",
+      "description": "Contributed to an end-to-end document processing platform covering structured data extraction, validation and secure cloud deployment, and supported infrastructure automation, automated testing, production readiness and technical handover of the delivered scope.",
       "tags": [
         "Python",
         "Microsoft Azure",
@@ -224,9 +222,7 @@
       "scope": [
         "PDF document processing and document understanding",
         "Structured data extraction and JSON output",
-        "Data validation",
-        "Barcode matching and processing",
-        "Lot and expiry information extraction",
+        "Field validation and data quality checks",
         "Private cloud deployment",
         "Infrastructure as code",
         "Automated testing",
@@ -242,7 +238,7 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "SubC",
+      "client": "SubC Imaging",
       "domain": "Industrial technology and hybrid AI infrastructure",
       "stage": "Feasibility Assessment",
       "title": "Hybrid AI architecture and deployment planning",
@@ -276,10 +272,10 @@
       "group": "genesis",
       "featured": true,
       "client": "QualiTEAS",
-      "domain": "Industrial technology and interactive mapping",
+      "domain": "Industrial technology",
       "stage": "Proof of Concept",
-      "title": "Computer vision and interactive mapping",
-      "description": "Contributed to a computer vision proof of concept that turns complex static maps into structured, interactive digital representations, including visual data processing and technical planning for later implementation.",
+      "title": "Computer vision proof of concept",
+      "description": "Contributed to a computer vision proof of concept that turns complex images into structured, interactive representations, including visual data processing and technical planning for later implementation.",
       "tags": [
         "Python",
         "Computer Vision",
@@ -288,10 +284,10 @@
         "Interactive Visualization"
       ],
       "scope": [
-        "Image and map processing",
+        "Image processing",
         "Region identification and segmentation",
         "Structured visual data extraction",
-        "Interactive map representation",
+        "Interactive visualization",
         "Dataset assessment",
         "Proof-of-concept development",
         "Requirements analysis and technical planning",
@@ -311,22 +307,22 @@
       "domain": "Accessibility and 3D home assessment",
       "stage": "MVP",
       "title": "3D scan intelligence and accessibility assessment",
-      "description": "Built a machine learning engine that turns 3D home scans into structured fixture information for accessibility assessments, with uncertainty-aware processing that flags cases needing further review.",
+      "description": "Built a machine learning engine that turns 3D home scans into structured fixture information for accessibility assessments, designed to flag results that need further review instead of guessing.",
       "tags": [
         "Python",
-        "LiDAR",
+        "Machine Learning",
         "Computer Vision",
         "3D Data Processing",
         "Structured Outputs"
       ],
       "scope": [
         "3D scan processing",
-        "LiDAR and spatial data analysis",
+        "Spatial data analysis",
         "Fixture identification",
         "Structured data generation",
-        "Spatial measurement assessment",
+        "Measurement assessment",
         "Model evaluation",
-        "Uncertainty-aware processing",
+        "Review flags for uncertain results",
         "MVP development"
       ],
       "categories": [
@@ -338,7 +334,7 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Scient",
+      "client": "Scient Analytics",
       "domain": "Scientific technology and hyperspectral analytics",
       "stage": "Development and Evaluation",
       "title": "Hyperspectral data processing and mineral identification",
@@ -353,8 +349,7 @@
       "scope": [
         "Hyperspectral data processing",
         "Spectral signal analysis",
-        "Despiking and noise reduction",
-        "Data preprocessing",
+        "Noise reduction and data preprocessing",
         "Mineral identification",
         "Scientific data visualization",
         "User interface development",
@@ -379,8 +374,7 @@
         "Audio ML",
         "ONNX",
         "Edge AI",
-        "Signal Processing",
-        "DeepFilterNet"
+        "Signal Processing"
       ],
       "scope": [
         "Emergency sound and acoustic event detection",
@@ -388,7 +382,7 @@
         "Audio classification and real-time processing",
         "Edge model optimization",
         "Industrial noise reduction",
-        "Deep learning-based denoising (DeepFilterNet, DTLN)",
+        "Deep learning-based denoising",
         "Digital signal processing",
         "Model benchmarking",
         "Technical feasibility analysis"
@@ -462,11 +456,11 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Weeva",
-      "domain": "Business decision support",
+      "client": "Weevva",
+      "domain": "Rental technology and decision support",
       "stage": "MVP in Progress",
       "title": "Evidence verification and AI decision support",
-      "description": "Contributing to an MVP that gathers public evidence for business questions, verifies quotations against their original sources and synthesizes the findings into evidence-supported recommendations.",
+      "description": "Contributing to an AI decision-support MVP focused on evidence retrieval, source verification and LLM-based synthesis, with evaluation and reliability checks.",
       "tags": [
         "Python",
         "LLM Verification",
@@ -476,12 +470,10 @@
         "Generative AI"
       ],
       "scope": [
-        "Business question analysis",
+        "Requirements analysis",
         "Web-based information retrieval",
-        "Evidence collection",
-        "Source verification and quotation validation",
+        "Evidence collection and source verification",
         "LLM-based information synthesis",
-        "Recommendation generation",
         "Evaluation and reliability checks"
       ],
       "categories": [
@@ -532,10 +524,11 @@
       "stage": "Delivered",
       "attribution": "Independent contracted engagement",
       "title": "Corporate website design and development",
-      "description": "Designed, developed and delivered a corporate website aligned with the client's brand, business goals and services, managing implementation, responsive design, content presentation and refinements based on client feedback.",
+      "description": "Designed, developed and delivered the company's website with WordPress and Elementor, extended with custom code, aligned with its brand, services and goals, and refined through client feedback.",
       "tags": [
         "Web Development",
-        "Frontend Development",
+        "WordPress",
+        "Elementor",
         "Responsive Design",
         "UI/UX"
       ],
@@ -565,12 +558,13 @@
       "client": "Yetman Marine",
       "domain": "Marine safety and first aid training",
       "stage": "Delivered",
-      "attribution": "Independent contracted engagement",
+      "attribution": "Independent contracted engagement through Idea Box 360",
       "title": "Business website for a first aid training provider",
-      "description": "Developed and delivered a responsive business website tailored to the client's industry, services and online presence, incorporating client feedback throughout implementation.",
+      "description": "Developed and delivered a responsive website for a first aid training provider with WordPress and Elementor, extended with custom code, incorporating client feedback throughout. The live site credits Idea Box 360, through which the work was contracted.",
       "tags": [
         "Web Development",
-        "Frontend Development",
+        "WordPress",
+        "Elementor",
         "Responsive Design",
         "UI/UX"
       ],
