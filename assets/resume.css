@@ -92,6 +92,15 @@ li {
 
 .role {
     margin-top: 0.085in;
+}
+
+/* A role may continue on the next page, but never splits inside a bullet or leaves its title behind. */
+.role h3,
+.role .date {
+    break-after: avoid;
+}
+
+.role li {
     break-inside: avoid;
 }
 
