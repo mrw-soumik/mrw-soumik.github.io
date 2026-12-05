@@ -13,186 +13,586 @@
     "web": "Web Development"
   },
   "stages": [
-    "Delivered", "In Delivery", "MVP", "MVP in Progress", "Proof of Concept", "Prototype",
-    "Prototype and Production Support", "Development and Evaluation",
-    "Prototyping and Technical Evaluation", "Feasibility Assessment", "Architecture Review",
+    "Delivered",
+    "In Delivery",
+    "MVP",
+    "MVP in Progress",
+    "Proof of Concept",
+    "Prototype",
+    "Prototype and Production Support",
+    "Development and Evaluation",
+    "Prototyping and Technical Evaluation",
+    "Feasibility Assessment",
+    "Architecture Review",
     "Architecture and Roadmap Planning"
   ],
   "engagements": [
     {
-      "group": "genesis", "featured": true,
-      "client": "Kedge Health", "domain": "Healthcare technology and clinical workflow systems",
+      "group": "genesis",
+      "featured": true,
+      "client": "Kedge Health",
+      "domain": "Healthcare technology and clinical workflow systems",
       "stage": "In Delivery",
       "title": "Clinical workflow engineering and platform reliability",
       "description": "Contributing to the development and improvement of a healthcare software platform: clinical workflow logic, application features, database changes, automated testing, code reviews and cloud deployment planning, along with technical coordination, implementation planning and stakeholder communication.",
-      "tags": ["Software Engineering", "AWS", "Database Engineering", "Automated Testing", "CI/CD", "Software Architecture"],
-      "scope": ["Clinical rules and workflow implementation", "Application and backend engineering", "Database changes and migrations", "Automated regression testing", "Code and architecture reviews", "Software reliability and quality assurance", "Cloud infrastructure and deployment planning", "Technical documentation", "Implementation estimation", "Stakeholder communication"],
-      "categories": ["software", "cloud", "health", "leadership", "analysis"]
+      "tags": [
+        "Software Engineering",
+        "AWS",
+        "Database Engineering",
+        "Automated Testing",
+        "CI/CD",
+        "Software Architecture"
+      ],
+      "scope": [
+        "Clinical rules and workflow implementation",
+        "Application and backend engineering",
+        "Database changes and migrations",
+        "Automated regression testing",
+        "Code and architecture reviews",
+        "Software reliability and quality assurance",
+        "Cloud infrastructure and deployment planning",
+        "Technical documentation",
+        "Implementation estimation",
+        "Stakeholder communication"
+      ],
+      "categories": [
+        "software",
+        "cloud",
+        "health",
+        "leadership",
+        "analysis"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "Artinus", "domain": "B2B AI and data analytics",
+      "group": "genesis",
+      "featured": true,
+      "client": "Artinus",
+      "domain": "B2B AI and data analytics",
       "stage": "Delivered",
       "title": "Enterprise document intelligence and RAG platform",
       "description": "Built and owned the technical development of a cloud-based document intelligence platform that extracts and validates structured information from business documents and answers questions with citations. Supported end-to-end implementation, data processing, cloud integration, automated quality checks and technical delivery.",
-      "tags": ["Python", "Microsoft Azure", "OCR", "RAG", "pgvector", "CI/CD"],
-      "scope": ["Intelligent document processing", "Structured data extraction", "OCR and document understanding", "Data validation and transformation", "Business document ingestion pipelines", "Retrieval-augmented generation", "Vector database integration", "Citation-backed question answering", "Cloud infrastructure", "Automated testing and security checks", "Technical delivery and documentation"],
-      "categories": ["ai", "genai", "data", "software", "cloud", "architecture"]
+      "tags": [
+        "Python",
+        "Microsoft Azure",
+        "OCR",
+        "RAG",
+        "pgvector",
+        "CI/CD"
+      ],
+      "scope": [
+        "Intelligent document processing",
+        "Structured data extraction",
+        "OCR and document understanding",
+        "Data validation and transformation",
+        "Business document ingestion pipelines",
+        "Retrieval-augmented generation",
+        "Vector database integration",
+        "Citation-backed question answering",
+        "Cloud infrastructure",
+        "Automated testing and security checks",
+        "Technical delivery and documentation"
+      ],
+      "categories": [
+        "ai",
+        "genai",
+        "data",
+        "software",
+        "cloud",
+        "architecture"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "Confidential client", "domain": "Accessibility and inclusive education",
+      "group": "genesis",
+      "featured": true,
+      "client": "Confidential client",
+      "domain": "Accessibility and inclusive education",
       "stage": "In Delivery",
       "title": "Accessible and personalized learning application",
       "description": "Leading technical delivery of a customizable 2D learning application for inclusive, accessible learning: application architecture, personalized content workflows, accessibility features, front-end implementation, quality assurance and stakeholder coordination.",
-      "tags": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Accessibility", "Generative AI"],
-      "scope": ["Requirements discovery", "Technical project leadership", "Full-stack application development", "Accessible user interface design", "Personalized learning content", "Customizable visual characters and inclusive representation", "AI-assisted visual content workflows", "Offline functionality and printable content", "Software testing and quality assurance", "Technical documentation and deployment planning", "Client demonstrations and stakeholder feedback"],
-      "categories": ["software", "genai", "health", "leadership", "analysis"]
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Accessibility",
+        "Generative AI"
+      ],
+      "scope": [
+        "Requirements discovery",
+        "Technical project leadership",
+        "Full-stack application development",
+        "Accessible user interface design",
+        "Personalized learning content",
+        "Customizable visual characters and inclusive representation",
+        "AI-assisted visual content workflows",
+        "Offline functionality and printable content",
+        "Software testing and quality assurance",
+        "Technical documentation and deployment planning",
+        "Client demonstrations and stakeholder feedback"
+      ],
+      "categories": [
+        "software",
+        "genai",
+        "health",
+        "leadership",
+        "analysis"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "StarLuv", "domain": "Retail product discovery",
+      "group": "genesis",
+      "featured": true,
+      "client": "StarLuv",
+      "domain": "Retail product discovery",
       "stage": "Delivered",
       "title": "Intelligent product discovery and personalization",
       "description": "Developed personalization and ranking components within a retrieve, rank and explain recommendation workflow, and contributed to product data onboarding, semantic retrieval, recommendation validation and automated evaluation.",
-      "tags": ["Python", "Recommendation Systems", "Vector Search", "Semantic Search", "LLM APIs", "Evaluation"],
-      "scope": ["Recommendation systems and user preference modelling", "Product personalization", "Product data processing", "Semantic search and vector retrieval", "Recommendation ranking", "LLM-assisted explanations", "Evaluation frameworks and automated regression testing", "Recommendation quality assessment", "Experimentation infrastructure"],
-      "categories": ["ai", "genai", "data", "software"]
+      "tags": [
+        "Python",
+        "Recommendation Systems",
+        "Vector Search",
+        "Semantic Search",
+        "LLM APIs",
+        "Evaluation"
+      ],
+      "scope": [
+        "Recommendation systems and user preference modelling",
+        "Product personalization",
+        "Product data processing",
+        "Semantic search and vector retrieval",
+        "Recommendation ranking",
+        "LLM-assisted explanations",
+        "Evaluation frameworks and automated regression testing",
+        "Recommendation quality assessment",
+        "Experimentation infrastructure"
+      ],
+      "categories": [
+        "ai",
+        "genai",
+        "data",
+        "software"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "Nucliq", "domain": "Healthcare and biotechnology",
+      "group": "genesis",
+      "featured": true,
+      "client": "Nucliq",
+      "domain": "Healthcare and biotechnology",
       "stage": "Prototype and Production Support",
       "title": "Biomedical knowledge assistant and RAG platform",
       "description": "Developed the initial serverless RAG prototype on AWS and supported the broader production implementation, including document ingestion, vector retrieval and guardrails for health-related answers.",
-      "tags": ["AWS", "Python", "RAG", "pgvector", "Terraform", "Responsible AI"],
-      "scope": ["Serverless AI prototyping", "Document ingestion", "Knowledge retrieval and retrieval-augmented generation", "Vector database integration", "Guardrails for health-related responses", "Cloud infrastructure and infrastructure automation", "Production implementation support"],
-      "categories": ["ai", "genai", "cloud", "health", "architecture"]
+      "tags": [
+        "AWS",
+        "Python",
+        "RAG",
+        "pgvector",
+        "Terraform",
+        "Responsible AI"
+      ],
+      "scope": [
+        "Serverless AI prototyping",
+        "Document ingestion",
+        "Knowledge retrieval and retrieval-augmented generation",
+        "Vector database integration",
+        "Guardrails for health-related responses",
+        "Cloud infrastructure and infrastructure automation",
+        "Production implementation support"
+      ],
+      "categories": [
+        "ai",
+        "genai",
+        "cloud",
+        "health",
+        "architecture"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "DuaTask", "domain": "Business operations and pharmacy-related document workflows",
+      "group": "genesis",
+      "featured": true,
+      "client": "DuaTask",
+      "domain": "Business operations and pharmacy-related document workflows",
       "stage": "Delivered",
       "title": "Intelligent document processing and cloud deployment",
       "description": "Contributed to an end-to-end document processing platform covering structured data extraction, validation, barcode-related processing and secure cloud deployment, and supported infrastructure automation, automated testing, production readiness and technical handover of the delivered scope.",
-      "tags": ["Python", "Microsoft Azure", "OCR", "Document Intelligence", "Infrastructure as Code", "Automated Testing"],
-      "scope": ["PDF document processing and document understanding", "Structured data extraction and JSON output", "Data validation", "Barcode matching and processing", "Lot and expiry information extraction", "Private cloud deployment", "Infrastructure as code", "Automated testing", "Production readiness and handover documentation"],
-      "categories": ["ai", "software", "data", "cloud"]
+      "tags": [
+        "Python",
+        "Microsoft Azure",
+        "OCR",
+        "Document Intelligence",
+        "Infrastructure as Code",
+        "Automated Testing"
+      ],
+      "scope": [
+        "PDF document processing and document understanding",
+        "Structured data extraction and JSON output",
+        "Data validation",
+        "Barcode matching and processing",
+        "Lot and expiry information extraction",
+        "Private cloud deployment",
+        "Infrastructure as code",
+        "Automated testing",
+        "Production readiness and handover documentation"
+      ],
+      "categories": [
+        "ai",
+        "software",
+        "data",
+        "cloud"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "SubC", "domain": "Industrial technology and hybrid AI infrastructure",
+      "group": "genesis",
+      "featured": true,
+      "client": "SubC",
+      "domain": "Industrial technology and hybrid AI infrastructure",
       "stage": "Feasibility Assessment",
       "title": "Hybrid AI architecture and deployment planning",
       "description": "Evaluated hybrid local and cloud AI deployment approaches, weighing technical feasibility, infrastructure requirements, operating costs, dependencies and phased delivery, and supported architecture planning to inform implementation decisions.",
-      "tags": ["Cloud Architecture", "Hybrid AI", "Local AI Deployment", "Cost Modelling", "Solution Architecture"],
-      "scope": ["Technical discovery", "Hybrid local and cloud architecture", "Deployment feasibility assessment", "Infrastructure requirements analysis", "Cloud versus local processing evaluation", "Operating cost analysis", "Technical risk assessment", "Implementation, dependency and milestone planning", "Stakeholder communication"],
-      "categories": ["cloud", "architecture", "analysis", "leadership"]
+      "tags": [
+        "Cloud Architecture",
+        "Hybrid AI",
+        "Local AI Deployment",
+        "Cost Modelling",
+        "Solution Architecture"
+      ],
+      "scope": [
+        "Technical discovery",
+        "Hybrid local and cloud architecture",
+        "Deployment feasibility assessment",
+        "Infrastructure requirements analysis",
+        "Cloud versus local processing evaluation",
+        "Operating cost analysis",
+        "Technical risk assessment",
+        "Implementation, dependency and milestone planning",
+        "Stakeholder communication"
+      ],
+      "categories": [
+        "cloud",
+        "architecture",
+        "analysis",
+        "leadership"
+      ]
     },
     {
-      "group": "genesis", "featured": true,
-      "client": "QualiTEAS", "domain": "Industrial technology and interactive mapping",
+      "group": "genesis",
+      "featured": true,
+      "client": "QualiTEAS",
+      "domain": "Industrial technology and interactive mapping",
       "stage": "Proof of Concept",
       "title": "Computer vision and interactive mapping",
       "description": "Contributed to a computer vision proof of concept that turns complex static maps into structured, interactive digital representations, including visual data processing and technical planning for later implementation.",
-      "tags": ["Python", "Computer Vision", "Image Processing", "Image Segmentation", "Interactive Visualization"],
-      "scope": ["Image and map processing", "Region identification and segmentation", "Structured visual data extraction", "Interactive map representation", "Dataset assessment", "Proof-of-concept development", "Requirements analysis and technical planning", "Client coordination"],
-      "categories": ["ai", "software", "data", "analysis"]
+      "tags": [
+        "Python",
+        "Computer Vision",
+        "Image Processing",
+        "Image Segmentation",
+        "Interactive Visualization"
+      ],
+      "scope": [
+        "Image and map processing",
+        "Region identification and segmentation",
+        "Structured visual data extraction",
+        "Interactive map representation",
+        "Dataset assessment",
+        "Proof-of-concept development",
+        "Requirements analysis and technical planning",
+        "Client coordination"
+      ],
+      "categories": [
+        "ai",
+        "software",
+        "data",
+        "analysis"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "OmaScan", "domain": "Accessibility and 3D home assessment",
+      "group": "genesis",
+      "featured": false,
+      "client": "OmaScan",
+      "domain": "Accessibility and 3D home assessment",
       "stage": "MVP",
       "title": "3D scan intelligence and accessibility assessment",
       "description": "Built a machine learning engine that turns 3D home scans into structured fixture information for accessibility assessments, with uncertainty-aware processing that flags cases needing further review.",
-      "tags": ["Python", "LiDAR", "Computer Vision", "3D Data Processing", "Structured Outputs"],
-      "scope": ["3D scan processing", "LiDAR and spatial data analysis", "Fixture identification", "Structured data generation", "Spatial measurement assessment", "Model evaluation", "Uncertainty-aware processing", "MVP development"],
-      "categories": ["ai", "health", "data"]
+      "tags": [
+        "Python",
+        "LiDAR",
+        "Computer Vision",
+        "3D Data Processing",
+        "Structured Outputs"
+      ],
+      "scope": [
+        "3D scan processing",
+        "LiDAR and spatial data analysis",
+        "Fixture identification",
+        "Structured data generation",
+        "Spatial measurement assessment",
+        "Model evaluation",
+        "Uncertainty-aware processing",
+        "MVP development"
+      ],
+      "categories": [
+        "ai",
+        "health",
+        "data"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "Scient", "domain": "Scientific technology and hyperspectral analytics",
+      "group": "genesis",
+      "featured": false,
+      "client": "Scient",
+      "domain": "Scientific technology and hyperspectral analytics",
       "stage": "Development and Evaluation",
       "title": "Hyperspectral data processing and mineral identification",
       "description": "Contributed to hyperspectral data processing workflows covering signal preprocessing, noise reduction, mineral identification and visualization to support scientific data interpretation.",
-      "tags": ["Python", "Hyperspectral Imaging", "Signal Processing", "Scientific Computing", "Data Visualization"],
-      "scope": ["Hyperspectral data processing", "Spectral signal analysis", "Despiking and noise reduction", "Data preprocessing", "Mineral identification", "Scientific data visualization", "User interface development", "Technical evaluation"],
-      "categories": ["ai", "data", "software"]
+      "tags": [
+        "Python",
+        "Hyperspectral Imaging",
+        "Signal Processing",
+        "Scientific Computing",
+        "Data Visualization"
+      ],
+      "scope": [
+        "Hyperspectral data processing",
+        "Spectral signal analysis",
+        "Despiking and noise reduction",
+        "Data preprocessing",
+        "Mineral identification",
+        "Scientific data visualization",
+        "User interface development",
+        "Technical evaluation"
+      ],
+      "categories": [
+        "ai",
+        "data",
+        "software"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "Audyse", "domain": "Audio AI and industrial sound processing",
+      "group": "genesis",
+      "featured": false,
+      "client": "Audyse",
+      "domain": "Audio AI and industrial sound processing",
       "stage": "Prototyping and Technical Evaluation",
       "title": "Audio intelligence and edge AI optimization",
       "description": "Contributed to emergency sound detection, direction estimation, edge model optimization and industrial noise reduction, comparing machine learning and signal processing approaches against real-time and deployment constraints. Not every approach evaluated was taken forward.",
-      "tags": ["Python", "Audio ML", "ONNX", "Edge AI", "Signal Processing", "DeepFilterNet"],
-      "scope": ["Emergency sound and acoustic event detection", "Sound direction estimation", "Audio classification and real-time processing", "Edge model optimization", "Industrial noise reduction", "Deep learning-based denoising (DeepFilterNet, DTLN)", "Digital signal processing", "Model benchmarking", "Technical feasibility analysis"],
-      "categories": ["ai"]
+      "tags": [
+        "Python",
+        "Audio ML",
+        "ONNX",
+        "Edge AI",
+        "Signal Processing",
+        "DeepFilterNet"
+      ],
+      "scope": [
+        "Emergency sound and acoustic event detection",
+        "Sound direction estimation",
+        "Audio classification and real-time processing",
+        "Edge model optimization",
+        "Industrial noise reduction",
+        "Deep learning-based denoising (DeepFilterNet, DTLN)",
+        "Digital signal processing",
+        "Model benchmarking",
+        "Technical feasibility analysis"
+      ],
+      "categories": [
+        "ai"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "Nditive", "domain": "Environmental sensor analytics",
+      "group": "genesis",
+      "featured": false,
+      "client": "Nditive",
+      "domain": "Environmental sensor analytics",
       "stage": "Prototype",
       "title": "Predictive analytics and anomaly detection",
       "description": "Prototyped forecasting and anomaly-detection models for environmental sensor data to assess predictive analytics approaches, and reported findings through monitoring dashboards.",
-      "tags": ["Python", "XGBoost", "Time-Series Analysis", "Anomaly Detection", "Grafana"],
-      "scope": ["Sensor data analysis", "Time-series preprocessing", "Forecasting", "Anomaly detection", "Predictive maintenance exploration", "Machine learning evaluation", "Monitoring dashboards", "Technical reporting"],
-      "categories": ["ai", "data"]
+      "tags": [
+        "Python",
+        "XGBoost",
+        "Time-Series Analysis",
+        "Anomaly Detection",
+        "Grafana"
+      ],
+      "scope": [
+        "Sensor data analysis",
+        "Time-series preprocessing",
+        "Forecasting",
+        "Anomaly detection",
+        "Predictive maintenance exploration",
+        "Machine learning evaluation",
+        "Monitoring dashboards",
+        "Technical reporting"
+      ],
+      "categories": [
+        "ai",
+        "data"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "Soma Health", "domain": "Clinical workflow support",
+      "group": "genesis",
+      "featured": false,
+      "client": "Soma Health",
+      "domain": "Clinical workflow support",
       "stage": "Architecture Review",
       "title": "Healthcare AI architecture and privacy-sensitive deployment",
       "description": "Reviewed and contributed to the architecture of a healthcare AI platform, assessing retrieval workflows, logging, deployment approaches, infrastructure costs and privacy considerations for a sensitive healthcare setting.",
-      "tags": ["AWS", "RAG", "Solution Architecture", "Privacy by Design", "Cloud Cost Analysis"],
-      "scope": ["AI solution architecture review", "Retrieval architecture assessment", "Cloud infrastructure assessment", "Logging considerations", "Privacy and security considerations", "Deployment planning", "Operating cost analysis", "Healthcare regulatory considerations", "Technical recommendations"],
-      "categories": ["architecture", "health", "cloud"]
+      "tags": [
+        "AWS",
+        "RAG",
+        "Solution Architecture",
+        "Privacy by Design",
+        "Cloud Cost Analysis"
+      ],
+      "scope": [
+        "AI solution architecture review",
+        "Retrieval architecture assessment",
+        "Cloud infrastructure assessment",
+        "Logging considerations",
+        "Privacy and security considerations",
+        "Deployment planning",
+        "Operating cost analysis",
+        "Healthcare regulatory considerations",
+        "Technical recommendations"
+      ],
+      "categories": [
+        "architecture",
+        "health",
+        "cloud"
+      ]
     },
     {
-      "group": "genesis", "featured": false,
-      "client": "Weeva", "domain": "Business decision support",
+      "group": "genesis",
+      "featured": false,
+      "client": "Weeva",
+      "domain": "Business decision support",
       "stage": "MVP in Progress",
       "title": "Evidence verification and AI decision support",
       "description": "Contributing to an MVP that gathers public evidence for business questions, verifies quotations against their original sources and synthesizes the findings into evidence-supported recommendations.",
-      "tags": ["Python", "LLM Verification", "Web Search", "Information Retrieval", "Evaluation", "Generative AI"],
-      "scope": ["Business question analysis", "Web-based information retrieval", "Evidence collection", "Source verification and quotation validation", "LLM-based information synthesis", "Recommendation generation", "Evaluation and reliability checks"],
-      "categories": ["ai", "genai", "analysis", "software"]
+      "tags": [
+        "Python",
+        "LLM Verification",
+        "Web Search",
+        "Information Retrieval",
+        "Evaluation",
+        "Generative AI"
+      ],
+      "scope": [
+        "Business question analysis",
+        "Web-based information retrieval",
+        "Evidence collection",
+        "Source verification and quotation validation",
+        "LLM-based information synthesis",
+        "Recommendation generation",
+        "Evaluation and reliability checks"
+      ],
+      "categories": [
+        "ai",
+        "genai",
+        "analysis",
+        "software"
+      ]
     },
     {
-      "group": "independent", "featured": true,
-      "client": "NexZenCX", "domain": "Customer experience and enterprise AI",
+      "group": "independent",
+      "featured": true,
+      "client": "NexZenCX",
+      "domain": "Customer experience and enterprise AI",
       "stage": "Architecture and Roadmap Planning",
       "attribution": "Independent professional engagement",
       "title": "Enterprise AI customer experience platform",
       "description": "Contributed to the technical architecture and implementation roadmap for an AI-enabled customer experience platform, defining platform capabilities, system requirements, implementation priorities and phased delivery milestones.",
-      "tags": ["Generative AI", "Solution Architecture", "Business Analysis", "Product Roadmap", "Enterprise AI"],
-      "scope": ["Business requirements analysis", "Enterprise AI solution planning", "Customer experience platform architecture", "Functional capability definition", "AI integration planning", "System design considerations", "Technical feasibility assessment", "Product roadmap and phased implementation planning", "Technical prioritization"],
-      "categories": ["architecture", "genai", "analysis"]
+      "tags": [
+        "Generative AI",
+        "Solution Architecture",
+        "Business Analysis",
+        "Product Roadmap",
+        "Enterprise AI"
+      ],
+      "scope": [
+        "Business requirements analysis",
+        "Enterprise AI solution planning",
+        "Customer experience platform architecture",
+        "Functional capability definition",
+        "AI integration planning",
+        "System design considerations",
+        "Technical feasibility assessment",
+        "Product roadmap and phased implementation planning",
+        "Technical prioritization"
+      ],
+      "categories": [
+        "architecture",
+        "genai",
+        "analysis"
+      ]
     },
     {
-      "group": "independent", "featured": true,
-      "client": "Idea Box 360", "domain": "Business consulting and venture development",
+      "group": "independent",
+      "featured": true,
+      "client": "Idea Box 360",
+      "domain": "Digital marketing agency",
       "stage": "Delivered",
       "attribution": "Independent contracted engagement",
       "title": "Corporate website design and development",
       "description": "Designed, developed and delivered a corporate website aligned with the client's brand, business goals and services, managing implementation, responsive design, content presentation and refinements based on client feedback.",
-      "tags": ["Web Development", "Frontend Development", "Responsive Design", "UI/UX"],
-      "scope": ["Client requirements gathering", "Website architecture", "Website design and development", "Responsive user interface development", "Brand alignment", "Content presentation and service information organization", "Client feedback and refinement", "Final delivery and client acceptance"],
-      "categories": ["software", "web", "analysis"],
-      "link": {"href": "https://ideabox360.com/", "text": "ideabox360.com"}
+      "tags": [
+        "Web Development",
+        "Frontend Development",
+        "Responsive Design",
+        "UI/UX"
+      ],
+      "scope": [
+        "Client requirements gathering",
+        "Website architecture",
+        "Website design and development",
+        "Responsive user interface development",
+        "Brand alignment",
+        "Content presentation and service information organization",
+        "Client feedback and refinement",
+        "Final delivery and client acceptance"
+      ],
+      "categories": [
+        "software",
+        "web",
+        "analysis"
+      ],
+      "link": {
+        "href": "https://ideabox360.com/",
+        "text": "ideabox360.com"
+      }
     },
     {
-      "group": "independent", "featured": true,
-      "client": "Yetman Marine", "domain": "Marine industry",
+      "group": "independent",
+      "featured": true,
+      "client": "Yetman Marine",
+      "domain": "Marine safety and first aid training",
       "stage": "Delivered",
       "attribution": "Independent contracted engagement",
-      "title": "Marine industry business website",
+      "title": "Business website for a first aid training provider",
       "description": "Developed and delivered a responsive business website tailored to the client's industry, services and online presence, incorporating client feedback throughout implementation.",
-      "tags": ["Web Development", "Frontend Development", "Responsive Design", "UI/UX"],
-      "scope": ["Business requirements analysis", "Website design and development", "Responsive front-end implementation", "Industry-specific content presentation", "Service information architecture", "User experience improvements", "Client feedback incorporation", "Final delivery and client acceptance"],
-      "categories": ["software", "web", "analysis"],
-      "link": {"href": "https://yetmanmarine.ca/", "text": "yetmanmarine.ca"}
+      "tags": [
+        "Web Development",
+        "Frontend Development",
+        "Responsive Design",
+        "UI/UX"
+      ],
+      "scope": [
+        "Business requirements analysis",
+        "Website design and development",
+        "Responsive front-end implementation",
+        "Industry-specific content presentation",
+        "Service information architecture",
+        "User experience improvements",
+        "Client feedback incorporation",
+        "Final delivery and client acceptance"
+      ],
+      "categories": [
+        "software",
+        "web",
+        "analysis"
+      ],
+      "link": {
+        "href": "https://yetmanmarine.ca/",
+        "text": "yetmanmarine.ca"
+      }
     }
   ]
 }
