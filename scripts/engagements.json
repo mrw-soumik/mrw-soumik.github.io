@@ -1,5 +1,5 @@
 {
-  "_comment": "Source of truth for the client engagement cards. Edit here, then run: python3 scripts/build-engagements.py. Only publication-approved client names belong in this public file.",
+  "_comment": "Source of truth for the client engagement cards. Edit here, then run: python3 scripts/build-engagements.py. Every engagement is listed as a confidential client until disclosure permission is confirmed in writing.",
   "categories": {
     "ai": "AI & Machine Learning",
     "genai": "Generative & Agentic AI",
@@ -30,10 +30,10 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Kedge Health",
-      "domain": "Healthcare technology and clinical workflow systems",
+      "client": "Confidential client",
+      "domain": "Healthcare technology",
       "stage": "In Delivery",
-      "title": "Clinical workflow engineering and platform reliability",
+      "title": "Healthcare platform engineering and reliability",
       "description": "Contributing to the development and improvement of a healthcare software platform: workflow features, application functionality, database changes, automated testing, code reviews and cloud deployment planning, along with technical coordination, implementation planning and stakeholder communication.",
       "tags": [
         "Software Engineering",
@@ -66,8 +66,8 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Artinus Consulting",
-      "domain": "B2B AI and data analytics",
+      "client": "Confidential client",
+      "domain": "Professional services",
       "stage": "Delivered",
       "title": "Enterprise document intelligence and RAG platform",
       "description": "Built and owned the technical development of a cloud-based document intelligence platform that extracts and validates structured information from business documents and answers questions with citations. Supported end-to-end implementation, data processing, cloud integration, automated quality checks and technical delivery.",
@@ -104,10 +104,10 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "My Speech Balloon",
-      "domain": "Accessibility and inclusive education",
+      "client": "Confidential client",
+      "domain": "Education technology",
       "stage": "In Delivery",
-      "title": "Accessible and personalized learning application",
+      "title": "Accessible personalized learning application",
       "description": "Leading technical delivery of an accessible, personalized learning application: application architecture, full-stack implementation, accessibility, quality assurance and stakeholder coordination.",
       "tags": [
         "Next.js",
@@ -139,10 +139,10 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Starluv",
-      "domain": "Retail product discovery",
+      "client": "Confidential client",
+      "domain": "Consumer technology",
       "stage": "Delivered",
-      "title": "Intelligent product discovery and personalization",
+      "title": "Recommendation and personalization system",
       "description": "Developed personalization and ranking components within a retrieve, rank and explain recommendation workflow, and contributed to product data onboarding, semantic retrieval, recommendation validation and automated evaluation.",
       "tags": [
         "Python",
@@ -173,10 +173,10 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "Nucliq Biologics",
-      "domain": "Healthcare and biotechnology",
+      "client": "Confidential client",
+      "domain": "Life sciences",
       "stage": "Prototype and Production Support",
-      "title": "Biomedical knowledge assistant and RAG platform",
+      "title": "Life sciences knowledge assistant and RAG platform",
       "description": "Developed the initial serverless RAG prototype on AWS and supported the broader production implementation, including document ingestion, vector retrieval and guardrails for health-related answers.",
       "tags": [
         "AWS",
@@ -206,10 +206,10 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "DuaTask",
-      "domain": "Healthcare operations and document workflows",
+      "client": "Confidential client",
+      "domain": "Healthcare technology",
       "stage": "Delivered",
-      "title": "Intelligent document processing and cloud deployment",
+      "title": "Document processing platform and secure cloud deployment",
       "description": "Contributed to an end-to-end document processing platform covering structured data extraction, validation and secure cloud deployment, and supported infrastructure automation, automated testing, production readiness and technical handover of the delivered scope.",
       "tags": [
         "Python",
@@ -238,8 +238,8 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "SubC Imaging",
-      "domain": "Industrial technology and hybrid AI infrastructure",
+      "client": "Confidential client",
+      "domain": "Industrial technology",
       "stage": "Feasibility Assessment",
       "title": "Hybrid AI architecture and deployment planning",
       "description": "Evaluated hybrid local and cloud AI deployment approaches, weighing technical feasibility, infrastructure requirements, operating costs, dependencies and phased delivery, and supported architecture planning to inform implementation decisions.",
@@ -271,7 +271,7 @@
     {
       "group": "genesis",
       "featured": true,
-      "client": "QualiTEAS",
+      "client": "Confidential client",
       "domain": "Industrial technology",
       "stage": "Proof of Concept",
       "title": "Computer vision proof of concept",
@@ -303,11 +303,11 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "OmaScan",
-      "domain": "Accessibility and 3D home assessment",
+      "client": "Confidential client",
+      "domain": "Property technology",
       "stage": "MVP",
-      "title": "3D scan intelligence and accessibility assessment",
-      "description": "Built a machine learning engine that turns 3D home scans into structured fixture information for accessibility assessments, designed to flag results that need further review instead of guessing.",
+      "title": "3D scan interpretation and structured data extraction",
+      "description": "Built a machine learning engine that turns 3D scan data into structured information about building features, designed to flag results that need further review instead of guessing.",
       "tags": [
         "Python",
         "Machine Learning",
@@ -318,7 +318,7 @@
       "scope": [
         "3D scan processing",
         "Spatial data analysis",
-        "Fixture identification",
+        "Feature identification",
         "Structured data generation",
         "Measurement assessment",
         "Model evaluation",
@@ -327,30 +327,29 @@
       ],
       "categories": [
         "ai",
-        "health",
         "data"
       ]
     },
     {
       "group": "genesis",
       "featured": false,
-      "client": "Scient Analytics",
-      "domain": "Scientific technology and hyperspectral analytics",
+      "client": "Confidential client",
+      "domain": "Scientific technology",
       "stage": "Development and Evaluation",
-      "title": "Hyperspectral data processing and mineral identification",
-      "description": "Contributed to hyperspectral data processing workflows covering signal preprocessing, noise reduction, mineral identification and visualization to support scientific data interpretation.",
+      "title": "Scientific imaging data processing and classification",
+      "description": "Contributed to scientific imaging data workflows covering signal preprocessing, noise reduction, material classification and visualization to support data interpretation.",
       "tags": [
         "Python",
-        "Hyperspectral Imaging",
+        "Imaging Data Processing",
         "Signal Processing",
         "Scientific Computing",
         "Data Visualization"
       ],
       "scope": [
-        "Hyperspectral data processing",
-        "Spectral signal analysis",
+        "Imaging data processing",
+        "Signal analysis",
         "Noise reduction and data preprocessing",
-        "Mineral identification",
+        "Material classification",
         "Scientific data visualization",
         "User interface development",
         "Technical evaluation"
@@ -364,11 +363,11 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Audyse",
-      "domain": "Audio AI and industrial sound processing",
+      "client": "Confidential client",
+      "domain": "Industrial technology",
       "stage": "Prototyping and Technical Evaluation",
       "title": "Audio intelligence and edge AI optimization",
-      "description": "Contributed to emergency sound detection, direction estimation, edge model optimization and industrial noise reduction, comparing machine learning and signal processing approaches against real-time and deployment constraints. Not every approach evaluated was taken forward.",
+      "description": "Contributed to acoustic event detection, sound direction estimation, edge model optimization and noise reduction, comparing machine learning and signal processing approaches against real-time and deployment constraints. Not every approach evaluated was taken forward.",
       "tags": [
         "Python",
         "Audio ML",
@@ -377,11 +376,11 @@
         "Signal Processing"
       ],
       "scope": [
-        "Emergency sound and acoustic event detection",
+        "Acoustic event detection",
         "Sound direction estimation",
         "Audio classification and real-time processing",
         "Edge model optimization",
-        "Industrial noise reduction",
+        "Noise reduction",
         "Deep learning-based denoising",
         "Digital signal processing",
         "Model benchmarking",
@@ -394,11 +393,11 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Nditive",
-      "domain": "Environmental sensor analytics",
+      "client": "Confidential client",
+      "domain": "Environmental technology",
       "stage": "Prototype",
       "title": "Predictive analytics and anomaly detection",
-      "description": "Prototyped forecasting and anomaly-detection models for environmental sensor data to assess predictive analytics approaches, and reported findings through monitoring dashboards.",
+      "description": "Prototyped forecasting and anomaly-detection models for sensor data to assess predictive analytics approaches, and reported findings through monitoring dashboards.",
       "tags": [
         "Python",
         "XGBoost",
@@ -424,8 +423,8 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Soma Health",
-      "domain": "Clinical workflow support",
+      "client": "Confidential client",
+      "domain": "Healthcare technology",
       "stage": "Architecture Review",
       "title": "Healthcare AI architecture and privacy-sensitive deployment",
       "description": "Reviewed and contributed to the architecture of a healthcare AI platform, assessing retrieval workflows, logging, deployment approaches, infrastructure costs and privacy considerations for a sensitive healthcare setting.",
@@ -456,8 +455,8 @@
     {
       "group": "genesis",
       "featured": false,
-      "client": "Weevva",
-      "domain": "Rental technology and decision support",
+      "client": "Confidential client",
+      "domain": "Property technology",
       "stage": "MVP in Progress",
       "title": "Evidence verification and AI decision support",
       "description": "Contributing to an AI decision-support MVP focused on evidence retrieval, source verification and LLM-based synthesis, with evaluation and reliability checks.",
@@ -486,8 +485,8 @@
     {
       "group": "independent",
       "featured": true,
-      "client": "NexZenCX",
-      "domain": "Customer experience and enterprise AI",
+      "client": "Confidential client",
+      "domain": "Customer experience technology",
       "stage": "Architecture and Roadmap Planning",
       "attribution": "Independent professional engagement",
       "title": "Enterprise AI customer experience platform",
@@ -519,7 +518,7 @@
     {
       "group": "independent",
       "featured": true,
-      "client": "Idea Box 360",
+      "client": "Confidential client",
       "domain": "Digital marketing agency",
       "stage": "Delivered",
       "attribution": "Independent contracted engagement",
@@ -546,21 +545,17 @@
         "software",
         "web",
         "analysis"
-      ],
-      "link": {
-        "href": "https://ideabox360.com/",
-        "text": "ideabox360.com"
-      }
+      ]
     },
     {
       "group": "independent",
       "featured": true,
-      "client": "Yetman Marine",
-      "domain": "Marine safety and first aid training",
+      "client": "Confidential client",
+      "domain": "Safety training services",
       "stage": "Delivered",
-      "attribution": "Independent contracted engagement through Idea Box 360",
-      "title": "Business website for a first aid training provider",
-      "description": "Developed and delivered a responsive website for a first aid training provider with WordPress and Elementor, extended with custom code, incorporating client feedback throughout. The live site credits Idea Box 360, through which the work was contracted.",
+      "attribution": "Independent contracted engagement through a digital marketing agency",
+      "title": "Business website for a safety training provider",
+      "description": "Developed and delivered a responsive website for a safety training provider with WordPress and Elementor, extended with custom code, incorporating client feedback throughout.",
       "tags": [
         "Web Development",
         "WordPress",
@@ -582,11 +577,7 @@
         "software",
         "web",
         "analysis"
-      ],
-      "link": {
-        "href": "https://yetmanmarine.ca/",
-        "text": "yetmanmarine.ca"
-      }
+      ]
     }
   ]
 }
